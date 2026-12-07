@@ -64,3 +64,33 @@ decal UTBioRifleFullGreen	//Glowing spot
 	animator GoAwayBioGlow
 	LowerDecal "Q4PlasmaBlack"
 }
+
+fader GoAwayRedeemerSchorch
+{
+	DecayStart	2.5
+	DecayTime	5.0
+}
+
+decal RedeemerExploScorchBlack
+{
+	//pic EXPSCRCH
+	pic ROCKBUR2
+	shade "00 00 00"
+	x-scale 2.05
+	y-scale 2.05
+	randomflipx
+	randomflipy
+}
+
+decal RedeemerExploScorch
+{
+	pic ROCKBUR2
+	x-scale 0.75
+	y-scale 0.75
+	randomflipx
+	randomflipy
+	Fullbright
+	shade "FF 55 00"
+	animator GoAwayRedeemerSchorch
+	LowerDecal "RedeemerExploScorchBlack"
+}
